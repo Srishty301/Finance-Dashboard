@@ -2,7 +2,7 @@
 
 Backend assignment implementation with:
 
-- Express + SQLite persistence
+- Express
 - JWT authentication
 - Role-based access control (Viewer, Analyst, Admin)
 - Financial records CRUD + filtering
@@ -11,7 +11,7 @@ Backend assignment implementation with:
 
 ## Tech
 
-- Backend: Node.js, Express, SQLite (`better-sqlite3`), Zod, JWT
+- Backend: Node.js, Express, JWT
 - Frontend: React (Vite)
 
 ## Setup
